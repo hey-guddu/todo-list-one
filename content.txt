@@ -1,0 +1,87 @@
+
+#1 
+Node.JS To-Do List Project 
+
+-> Make Package.json 
+-> Install Package 
+-> Make Server 
+-> Make Files and Routes 
+-> Make Common Navbar 
+-> Interview Questions 
+-> Notes, Code and Playlist 
+
+#2 
+Add CSS to Navigation 
+
+-> Make file for CSS 
+-> Add CSS file to all pages 
+-> Write CSS for navbar 
+-> Interview Questions 
+-> Notes, Code and Playlist 
+
+#3 
+Make Add and Update Task Form 
+
+-> Make Add Task Form 
+-> Add style for Add Task page 
+-> Make Update Task form 
+-> Add style for Update Task page 
+-> Interview Questions 
+-> Notes, Code and Playlist 
+
+#4 
+Add Task in MongoDB Database 
+
+-> Install MongoDB npm package 
+-> Define db config 
+-> Create dbName and collection 
+-> Add data to Database 
+-> Interview Questions 
+-> Notes, Code and Playlist 
+
+#5 
+Task Listing 
+
+-> Get data from database 
+-> Display on UI 
+-> Apply Style 
+-> Interview Questions 
+-> Notes, Code and Playlist 
+
+#6 
+Delete Task 
+
+-> Make UI element for delete task 
+-> Add CSS 
+-> Make Route and delete task 
+-> Interview Questions 
+-> Notes, Code and Playlist 
+
+#7 
+Populate Data in Form Fields 
+
+-> Make Button for Update Task 
+-> Make Route for Populate Data 
+-> Fetch and Display Task Data 
+-> Interview Questions 
+-> Notes, Code and Playlist 
+
+#8 
+Update Task Data 
+
+-> Update action update task form 
+-> Make Route for UPDATE data 
+-> Check task is updated or not 
+-> Interview Questions 
+-> Notes, Code and Playlist 
+
+#9 
+Delete Multiple Task 
+
+-> Add Checkbox with each item 
+-> Add Delete button and style 
+-> Write code for delete multiple task 
+-> Interview Questions 
+-> Notes, Code and Playlist 
+
+
